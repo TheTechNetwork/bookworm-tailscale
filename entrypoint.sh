@@ -2,7 +2,7 @@
 set -e
 
 echo "🌀 Starting tailscaled..."
-/usr/sbin/tailscaled --state="${TAILSCALE_STATE_DIR:-/config}/tailscaled.state" --socket=/var/run/tailscale/tailscaled.sock &
+tailscaled --state="${TAILSCALE_STATE_DIR:-/config}/tailscaled.state" --socket=/var/run/tailscale/tailscaled.sock &
 sleep 3
 
 echo "🔐 Logging into Tailscale..."
